@@ -4,5 +4,5 @@ export default {
  roomName: "🟣 KROLEAGUE | REAL SOCCER 6V6 🟣",
   public: true,
   maxPlayers: 30,
-  token: `thr1.AAAAAGsiAdwgoore-v-K-g.vfg1SNoP-d8`, // paste your token from https://haxball.com/headlesstoken
+  token: `thr1.AAAAAGsoCDwNbvvwp6Z34w.mi2AG7VUb60`, // paste your token from https://haxball.com/headlesstoken
 };
