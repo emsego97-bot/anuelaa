@@ -391,6 +391,7 @@ const roomBuilder = async () => {
   const args: RoomConfigObject = {
     ...config,
     noPlayer: true,
+    geo: { code: "AR", lat: -34.6, lon: -58.4 },
   };
 
   room = HBInit(args);
