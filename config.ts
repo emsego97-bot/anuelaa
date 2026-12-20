@@ -5,5 +5,5 @@ export default {
   public: true,
 "stunServers": "stun:stun.l.google.com:19302",
  maxPlayers: 30,
-  token: `thr1.AAAAAGsoCDwNbvvwp6Z34w.mi2AG7VUb60`, // paste your token from https://haxball.com/headlesstoken
+  token: `thr1.AAAAAGsoIbfXpcjfJfzFjA.us1yD2QBMjQ`, // paste your token from https://haxball.com/headlesstoken
 };
